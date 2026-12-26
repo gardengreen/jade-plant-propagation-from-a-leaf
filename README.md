@@ -1,5 +1,7 @@
 # How to Propagate a Jade Plant From a Leaf
 
+![Generated illustration showing a jade plant, a leaf rooting on potting mix, and a young potted jade plant](images/jade-leaf-propagation.svg)
+
 A single healthy leaf is all you need to start a new jade plant (*Crassula ovata*). It is one of the simplest ways to share this long-lived succulent, and it works well on a bright windowsill in Australian homes — as long as you are patient and keep the leaf dry at the right moments.
 
 ## What you need
@@ -17,6 +19,8 @@ A single healthy leaf is all you need to start a new jade plant (*Crassula ovata
 3. **Lay it on mix.** Rest the leaf on top of slightly damp succulent mix rather than burying it. The new roots and rosette form at the base.
 4. **Water sparingly.** Mist lightly only when the mix is dry. Roots usually appear within a few weeks, followed by a tiny rosette; the mother leaf eventually shrivels as the pup grows.
 5. **Pot it up.** Once the pup has its own roots and a few leaves, move it to a small pot and water only when the mix has dried out.
+
+![Generated illustration of a young jade plant in a terracotta pot on a sunny windowsill beside a watering can](images/jade-pup-care.svg)
 
 ## Common problems
 
